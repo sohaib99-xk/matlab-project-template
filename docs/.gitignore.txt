@@ -1,0 +1,23 @@
+# MATLAB
+*.asv
+*.m~
+*.mlx.autosave
+slprj/
+codegen/
+resources/project/
+*.pcode
+
+# Figures / outputs
+*.fig
+output/
+filtered_sensor_exports/
+
+# Data
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.txt
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
